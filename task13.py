@@ -134,7 +134,7 @@ while True:
 
     print_menu()
 
-    ui = input()
+    ui = input().strip()
 
     if ui == "1":
         look_up_item(inventory)

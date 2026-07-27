@@ -128,7 +128,7 @@ print("4. Print all inventory")
 print("5. Exit")
 print()
 
-ui = input()
+ui = input().strip()
 
 if ui == "1":
     look_up_item(inventory)
